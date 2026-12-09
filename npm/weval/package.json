@@ -1,6 +1,6 @@
 {
   "name": "@bytecodealliance/weval",
-  "version": "0.5.1",
+  "version": "0.5.2-rc.0",
   "description": "The WebAssembly partial evaluator",
   "type": "module",
   "scripts": {
@@ -8,11 +8,11 @@
   },
   "main": "index.js",
   "optionalDependencies": {
-    "@bytecodealliance/weval-darwin-arm64": "0.5.1",
-    "@bytecodealliance/weval-darwin-x64": "0.5.1",
-    "@bytecodealliance/weval-linux-arm64": "0.5.1",
-    "@bytecodealliance/weval-linux-x64": "0.5.1",
-    "@bytecodealliance/weval-win32-x64": "0.5.1"
+    "@bytecodealliance/weval-darwin-arm64": "0.5.2-rc.0",
+    "@bytecodealliance/weval-darwin-x64": "0.5.2-rc.0",
+    "@bytecodealliance/weval-linux-arm64": "0.5.2-rc.0",
+    "@bytecodealliance/weval-linux-x64": "0.5.2-rc.0",
+    "@bytecodealliance/weval-win32-x64": "0.5.2-rc.0"
   },
   "engines": {
     "node": ">=18"
